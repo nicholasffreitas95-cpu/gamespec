@@ -1,7 +1,259 @@
 {
-  "updated": "2026-12-02T08:21:24.163Z",
+  "updated": "2026-12-03T12:59:29.391Z",
   "total": 40,
   "items": [
+    {
+      "title": "GameStop coloca à leilão acervo com 15 mil itens da revista Game Informer",
+      "link": "https://www.adrenaline.com.br/games/gamestop-coloca-a-leilao-acervo-com-15-mil-itens-da-revista-game-informer/",
+      "source": "Adrenaline",
+      "date": "2026-12-03T12:41:01.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Roteirista de GTA 5 trabalha em mundo aberto de comédia",
+      "link": "https://www.adrenaline.com.br/games/roteirista-de-gta-5-trabalha-em-mundo-aberto-de-comedia/",
+      "source": "Adrenaline",
+      "date": "2026-12-03T11:32:12.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Fortnite finalmente chega ao Linux com nova versão do Easy Anti-Cheat",
+      "link": "https://www.adrenaline.com.br/games/fortnite-finalmente-chega-ao-linux-com-nova-versao-do-easy-anti-cheat/",
+      "source": "Adrenaline",
+      "date": "2026-12-03T02:18:07.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Após anos de negativas, CEO da NVIDIA admite existência de contrabando de chips para a China",
+      "link": "https://www.adrenaline.com.br/nvidia/apos-anos-de-negativas-ceo-da-nvidia-admite-existencia-de-contrabando-de-chips-para-a-china/",
+      "source": "Adrenaline",
+      "date": "2026-12-03T01:45:29.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Xbox Series X&#124;S pode ganhar desempenho gráfico com novo compilador de shaders",
+      "link": "https://www.adrenaline.com.br/games/xbox-series-xs-pode-ganhar-desempenho-grafico-com-novo-compilador-de-shaders/",
+      "source": "Adrenaline",
+      "date": "2026-12-03T01:23:03.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Microsoft promete acelerar renderização neural com DirectX 12 e ganhos de até 10 vezes em IA",
+      "link": "https://www.adrenaline.com.br/softwares/microsoft-promete-acelerar-renderizacao-neural-com-directx-12-e-ganhos-de-ate-10-vezes-em-ia/",
+      "source": "Adrenaline",
+      "date": "2026-12-03T01:08:42.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "AMD alerta que crise das memórias RAM pode derrubar mercado de PCs",
+      "link": "https://www.adrenaline.com.br/ia/amd-alerta-que-crise-das-memorias-ram-pode-derrubar-mercado-de-pcs/",
+      "source": "Adrenaline",
+      "date": "2026-12-03T00:53:46.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "World of Warcraft Midnight recebe atualização Ecos do Núcleo com nova campanha e montaria",
+      "link": "https://www.adrenaline.com.br/games/world-of-warcraft-midnight-atualizacao-ecos-do-nucleo/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T21:51:30.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Xbox ganha suporte ao AMD FSR 4.1.2 Lite e amplia recursos de devkit",
+      "link": "https://www.adrenaline.com.br/games/xbox/xbox-ganha-suporte-ao-amd-fsr-4-1-2-lite-e-amplia-recursos-de-devkit/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T21:26:29.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Jogos de PlayStation em oferta por menos de R$ 10 neste Fim de Ano",
+      "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-10-neste-fim-de-ano/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T21:00:00.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "EA Sports FC 27 traz Diogo Jota de volta ao Ultimate Team",
+      "link": "https://www.adrenaline.com.br/games/ea-sports-fc-27-traz-diogo-jota-de-volta-ao-ultimate-team/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T20:45:54.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Blizzard anuncia departamento de games antigos com equipe dedicada",
+      "link": "https://www.adrenaline.com.br/games/blizzard-anuncia-departamento-de-games-antigos-com-equipe-dedicada/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T20:25:10.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Jogos com IA cresceram em 500% no catálogo do Steam desde 2024",
+      "link": "https://www.adrenaline.com.br/games/jogos-com-ia-cresceram-em-500-no-catalogo-do-steam-desde-2024/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T19:29:15.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "State of Decay 3 chega em acesso antecipado no dia 2 de março de 2027",
+      "link": "https://www.adrenaline.com.br/games/state-of-decay-3-chega-em-acesso-antecipado-no-dia-2-de-marco-de-2027/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T18:38:38.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Marvel&#8217;s Iron Man é anunciado para PS5, Xbox Series e PC; trailer de revelação sai nesta quinta (3)",
+      "link": "https://www.adrenaline.com.br/games/marvels-iron-man-anunciado-ps5-xbox-series-pc-teaser-trailer-revelacao/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T18:16:41.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Metro 2039 recebe vídeo de jogabilidade com 18 minutos",
+      "link": "https://www.adrenaline.com.br/games/metro-2039-recebe-video-de-jogabilidade-com-18-minutos/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T17:44:30.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Marathon terá modo PvP 3v3, nova classe e grandes mudanças no mapa em dezembro",
+      "link": "https://www.adrenaline.com.br/games/marathon-nova-classe-mapa-modo-pvp-3v3/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T17:37:20.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Intel vai substituir coolers que acompanham CPUs de 14ª geração (Raptor Lake Refresh)",
+      "link": "https://www.adrenaline.com.br/intel/intel-vai-substituir-coolers-que-acompanham-cpus-de-14a-geracao-raptor-lake-refresh/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T17:29:08.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Rayman Legends Retold vale a pena? Veja notas do jogo pela imprensa mundial",
+      "link": "https://www.adrenaline.com.br/games/rayman-legends-retold-vale-a-pena-veja-notas-do-jogo-pela-imprensa-mundial/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T17:22:53.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Jogos de PC em oferta de Black Friday por menos de R$ 20; veja lista!",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-black-friday-por-menos-de-r-20-veja-lista/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T17:09:08.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Overclocked para PC de graça hoje &#8211; resgate agora!",
+      "link": "https://www.adrenaline.com.br/games/pc-games/overclocked-para-pc-de-graca-hoje-resgate-agora/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T16:51:09.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Driver NVIDIA GeForce 621.47 otimiza Rayman e Path of Exile 2, e corrige bug em Nioh 3",
+      "link": "https://www.adrenaline.com.br/nvidia/driver-nvidia-geforce-621-47-otimiza-rayman-e-path-of-exile-2-e-corrige-bug-em-nioh-3/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T16:42:37.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Cyberpunk 2077 e The Witcher 3 em oferta na Steam com grande desconto",
+      "link": "https://www.adrenaline.com.br/games/pc-games/cyberpunk-2077-e-the-witcher-3-em-oferta-na-steam-com-grande-desconto/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T16:32:23.000Z",
+      "tag": "💰 Preços"
+    },
+    {
+      "title": "NVIDIA teve envios da H200 para a China liberados após “presente” à Casa Branca",
+      "link": "https://www.adrenaline.com.br/nvidia/nvidia-teve-envios-da-h200-para-a-china-liberados-apos-presente-a-casa-branca/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T16:30:51.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Call of Duty: Modern Warfare 4 e Warzone recebem novos mapas e evento de Natal",
+      "link": "https://www.adrenaline.com.br/games/call-of-duty-novos-mapas-dmz-especialistas/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T16:12:13.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Red Dead Online terá recompensas em triplo, armas e roupas grátis durante dezembro",
+      "link": "https://www.adrenaline.com.br/games/red-dead-online-natal-recompensas/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T15:57:46.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Pokémon Pokopia terá acessórios para Pokémon, câmera de drone e novas opções de personalização",
+      "link": "https://www.adrenaline.com.br/games/pokemon-pokopia-expansao-temporada/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T15:38:22.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "GTA 6 para PC: Take-Two derruba 7.800 repositórios do GitHub em ofensiva recorde",
+      "link": "https://www.adrenaline.com.br/games/gta-6-pc-take-two-derruba-7800-repositorios-github-dmca/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T14:38:46.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Windows 11 ganha ferramenta gratuita que recria experiência do Xbox 360 no PC",
+      "link": "https://www.adrenaline.com.br/noticias/windows-11-ganha-ferramenta-gratuita-que-recria-experiencia-do-xbox-360-no-pc/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T14:30:43.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "CPUs single-tile Intel Nova Lake-S destravadas para overclock terão limite de 250W, diz insider",
+      "link": "https://www.adrenaline.com.br/intel/cpus-single-tile-intel-nova-lake-s-destravadas-para-overclock-terao-limite-de-250w-diz-insider/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T14:16:10.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "GTA 6 sofreu um downgrade após seu último patch? Entenda a polêmica",
+      "link": "https://www.adrenaline.com.br/games/gta-6-sofreu-um-downgrade-apos-seu-ultimo-patch-entenda-a-polemica/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T14:10:05.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Jogos da Square Enix em oferta na Nuuvem; até 90% de desconto (+cupom)",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-square-enix-em-oferta-na-nuuvem-ate-90-de-desconto-cupom/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T14:00:00.000Z",
+      "tag": "💰 Preços"
+    },
+    {
+      "title": "AMD lança novos Ryzen 8000 para quem quer montar um PC sem placa de vídeo dedicada",
+      "link": "https://www.adrenaline.com.br/amd/amd-lanca-novos-ryzen-8000-para-quem-quer-montar-um-pc-sem-placa-de-video-dedicada/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T13:05:52.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Micron envia amostras de módulos CUDIMM e CSODIMM de 64GB chegando até 8.000MT/s",
+      "link": "https://www.adrenaline.com.br/hardware/micron-envia-amostras-de-modulos-cudimm-e-csodimm-de-64gb-chegando-ate-8-000mt-s/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T12:47:24.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "GTA 6 diminui mais rápido a bateria do DualSense do PlayStation 5",
+      "link": "https://www.adrenaline.com.br/games/gta-6-diminui-mais-rapido-a-bateria-do-dualsense-do-playstation-5/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T11:59:14.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "61% dos usuários acham que o Steam é um monopólio, mas isso não é um problema",
+      "link": "https://www.adrenaline.com.br/games/61-dos-usuarios-acham-que-o-steam-e-um-monopolio-mas-isso-nao-e-um-problema/",
+      "source": "Adrenaline",
+      "date": "2026-12-02T11:03:45.000Z",
+      "tag": "📰 Mercado"
+    },
     {
       "title": "Jogos de PC em oferta por menos de R$ 10 na Black Friday Nuuvem (+cupom)",
       "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-menos-de-r-10-na-black-friday-nuuvem-cupom/",
@@ -29,258 +281,6 @@
       "source": "Adrenaline",
       "date": "2026-12-02T00:18:18.000Z",
       "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "Tibia celebra 30 anos com 38 recompensas diárias, montaria especial e novas missões",
-      "link": "https://www.adrenaline.com.br/games/tibia-30-anos-recompensa/",
-      "source": "Adrenaline",
-      "date": "2026-12-02T00:07:00.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "Dune: Awakening recebe expansão gratuita Blood and Ice com novo mapa e desafios de sobrevivência",
-      "link": "https://www.adrenaline.com.br/games/dune-awakening-expansao-blood-and-ice/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T22:24:57.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "NVIDIA anuncia tecnologia que transforma redes 5G e 6G em sensores para inteligência artificial",
-      "link": "https://www.adrenaline.com.br/nvidia/nvidia-sensores-5g-redes-inteligencia-artificial/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T22:11:21.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "GTA 6 dominou 40% de todo o tempo de jogo do PS5 e Xbox em sua estreia",
-      "link": "https://www.adrenaline.com.br/games/gta-6-dominou-40-de-todo-o-tempo-de-jogo-do-ps5-e-xbox-em-sua-estreia/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T21:15:00.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos de PlayStation em oferta na Promoção de Fim de Ano",
-      "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-na-promocao-de-fim-de-ano/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T20:57:39.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "XBOX Game Pass recebe 11 jogos em dezembro — veja lista!",
-      "link": "https://www.adrenaline.com.br/games/xbox/xbox-game-pass-recebe-11-jogos-em-dezembro-veja-lista/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T20:19:38.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Need for Speed recebe remake em engine moderna para Windows, Linux e MacOS",
-      "link": "https://www.adrenaline.com.br/games/need-for-speed-recebe-remake-em-engine-moderna-para-windows-linux-e-macos/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T19:52:38.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos de PC em oferta por menos de R$ 15 na Promoção de Black Friday",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-menos-de-r-15-na-promocao-de-black-friday/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T19:44:06.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "ARC Raiders vai receber de volta modo PvE dedicado em breve",
-      "link": "https://www.adrenaline.com.br/games/arc-raiders-vai-receber-de-volta-modo-pve-dedicado-em-breve/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T19:19:40.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Arkane está próxima de encontrar um comprador para ela e seu Blade",
-      "link": "https://www.adrenaline.com.br/games/arkane-esta-proxima-de-encontrar-um-comprador-para-ela-e-seu-blade/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T18:50:29.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "AIDA64 v8.50 reformula teste de estabilidade e calcula tempo de vida de HDDs",
-      "link": "https://www.adrenaline.com.br/softwares/aida64-v8-50-reformula-teste-de-estabilidade-e-calcula-tempo-de-vida-de-hdds/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T18:34:10.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Codiguin Free Fire: veja lista de dezembro de 2026 e como resgatar",
-      "link": "https://www.adrenaline.com.br/games/codiguin-free-fire-veja-lista-de-dezembro-de-2026-e-como-resgatar/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T18:14:51.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "No Rest for the Wicked terá Open Beta para sistema de classes em 17 de dezembro",
-      "link": "https://www.adrenaline.com.br/games/no-rest-for-the-wicked-tera-open-beta-para-sistema-de-classes-em-17-de-dezembro/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T17:08:36.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "MSI revela MAG Z990 Tomahawk WIFI7, sua primeira placa-mãe Intel LGA 1954",
-      "link": "https://www.adrenaline.com.br/hardware/msi-revela-mag-z990-tomahawk-wifi7-sua-primeira-placa-mae-intel-lga-1954/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T16:18:23.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Ace Combat 8 recebe segunda temporada multiplayer com novas aeronaves e missões gratuitas",
-      "link": "https://www.adrenaline.com.br/games/ace-combat-8-segunda-temporada-atualizacao/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T15:49:12.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "Kojima afirma que cogitou dar fraldas como brindes aos jogadores de OD",
-      "link": "https://www.adrenaline.com.br/games/kojima-afirma-que-cogitou-dar-fraldas-como-brindes-aos-jogadores-de-od/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T15:36:27.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Enshrouded receberá montaria, DLC paga e nova região em 2027",
-      "link": "https://www.adrenaline.com.br/games/enshrouded-recebera-montaria-dlc-paga-e-nova-regiao-em-2027/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T14:55:25.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "NVIDIA e SpaceX querem levar data centers com 72 GPUs ao espaço",
-      "link": "https://www.adrenaline.com.br/nvidia/nvidia-e-spacex-querem-levar-data-centers-com-72-gpus-ao-espaco/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T14:40:32.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Códigos Clash Royale: veja lista de dezembro de 2026 e como resgatar",
-      "link": "https://www.adrenaline.com.br/games/codigos-clash-royale-veja-lista-de-dezembro-de-2026-e-como-resgatar/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T14:24:40.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Emulador de PS2 para Android recria interface clássica do console da Sony",
-      "link": "https://www.adrenaline.com.br/android/armsx2-3-0-modo-ps2-interface-classica-emulador-android/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T14:15:43.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "AMD Radeon 960M e 940M: primeiras benchmarks revelam desempenho das novas GPUs integradas",
-      "link": "https://www.adrenaline.com.br/amd/amd-radeon-960m-940m-benchmarks-rdna-4m-medusa-point/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T14:13:28.000Z",
-      "tag": "🔬 Review"
-    },
-    {
-      "title": "Red Dead Redemption 2 e Cyberpunk 2077 brilham no Steam Deck em novembro",
-      "link": "https://www.adrenaline.com.br/games/pc-games/red-dead-redemption-2-e-cyberpunk-2077-brilham-no-steam-deck-em-novembro/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T14:08:00.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Intel marca evento para 5 de janeiro na CES 2027 e deve revelar processadores Nova Lake",
-      "link": "https://www.adrenaline.com.br/intel/intel-marca-evento-para-5-de-janeiro-na-ces-2027-e-deve-revelar-processadores-nova-lake/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T13:06:50.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "Jogos da Capcom em oferta na Nuuvem; até 87% de desconto (+cupom)",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-capcom-em-oferta-na-nuuvem-ate-87-de-desconto-cupom/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T12:42:01.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "GTA 6 foi feito para receber expansões, afirma Jason Schreier",
-      "link": "https://www.adrenaline.com.br/games/gta-6-foi-feito-para-receber-expansoes-afirma-jason-schreier/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T12:30:18.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Samsung prepara tecnologia para SSDs com 50% mais capacidade por chip",
-      "link": "https://www.adrenaline.com.br/samsung/samsung-prepara-tecnologia-para-ssds-com-50-mais-capacidade-por-chip/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T12:25:17.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Sequência de Quantum Break depende da Microsoft, afirma Remedy",
-      "link": "https://www.adrenaline.com.br/games/sequencia-de-quantum-break-depende-da-microsoft-afirma-remedy/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T11:57:30.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Steam cancela próxima edição do Vem Aí por excesso de jogos",
-      "link": "https://www.adrenaline.com.br/games/steam-cancela-proxima-edicao-do-vem-ai-por-excesso-de-jogos/",
-      "source": "Adrenaline",
-      "date": "2026-12-01T11:25:01.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "GTA 6: como derrotar o assassino imortal e ganhar muito dinheiro",
-      "link": "https://www.adrenaline.com.br/games/gta-6-como-derrotar-o-assassino-imortal-e-ganhar-muito-dinheiro/",
-      "source": "Adrenaline",
-      "date": "2026-11-30T23:31:12.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos em oferta na Steam com até 90% de desconto nesta semana",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-em-oferta-na-steam-com-ate-90-de-desconto-nesta-semana-39/",
-      "source": "Adrenaline",
-      "date": "2026-11-30T23:23:00.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "GTA 6 tem furacões? Entenda como funciona e como liberar o fenômeno climático no jogo",
-      "link": "https://www.adrenaline.com.br/games/gta-6-tem-furacoes-entenda-como-funciona-e-como-liberar-o-fenomeno-climatico-no-jogo/",
-      "source": "Adrenaline",
-      "date": "2026-11-30T23:17:03.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Seu PC pega 60FPS no GTA 6?",
-      "link": "https://www.adrenaline.com.br/artigos/seu-pc-pega-60fps-no-gta-vi/",
-      "source": "Adrenaline",
-      "date": "2026-11-30T22:32:52.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos de PC por menos de R$ 5 em oferta de Black Friday",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-5-em-oferta-de-black-friday/",
-      "source": "Adrenaline",
-      "date": "2026-11-30T22:00:23.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Lançamentos de jogos em dezembro de 2026 &#8211; veja lista!",
-      "link": "https://www.adrenaline.com.br/games/lancamentos-de-jogos-em-dezembro-de-2026-veja-lista/",
-      "source": "Adrenaline",
-      "date": "2026-11-30T21:11:00.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "Sistema de moralidade muda o que GTA pode ser, afirma Rockstar Games",
-      "link": "https://www.adrenaline.com.br/games/sistema-de-moralidade-muda-o-que-gta-pode-ser-afirma-rockstar-games/",
-      "source": "Adrenaline",
-      "date": "2026-11-30T21:06:54.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Attack on Titan 3 libera demo gratuita amanhã, dia 1 de dezembro",
-      "link": "https://www.adrenaline.com.br/games/attack-on-titan-3-libera-demo-gratuita-amanha-dia-1-de-dezembro/",
-      "source": "Adrenaline",
-      "date": "2026-11-30T19:59:03.000Z",
-      "tag": "📰 Mercado"
     }
   ]
 }
