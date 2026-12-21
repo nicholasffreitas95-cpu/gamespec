@@ -1,7 +1,154 @@
 {
-  "updated": "2026-12-20T15:54:13.069Z",
+  "updated": "2026-12-21T19:59:20.749Z",
   "total": 40,
   "items": [
+    {
+      "title": "Maxsun prepara 7 placas Z990 para Intel Nova Lake-S, incluindo modelo com MCIO",
+      "link": "https://www.adrenaline.com.br/intel/maxsun-prepara-7-placas-z990-para-intel-nova-lake-s-incluindo-modelo-com-mcio/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T18:05:59.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Jogos da Ubisoft em oferta na Steam com até 90% de desconto",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-ubisoft-em-oferta-na-steam-com-ate-90-de-desconto-5/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T18:00:00.000Z",
+      "tag": "💰 Preços"
+    },
+    {
+      "title": "Parceiras da AMD teriam adiado aumento de preço de GPUs Radeon para janeiro",
+      "link": "https://www.adrenaline.com.br/amd/parceiras-da-amd-teriam-adiado-aumento-de-preco-de-gpus-radeon-para-janeiro/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T17:12:11.000Z",
+      "tag": "💰 Preços"
+    },
+    {
+      "title": "Como impedir que drivers da NVIDIA façam gravações excessivas no seu SSD",
+      "link": "https://www.adrenaline.com.br/nvidia/como-impedir-que-drivers-da-nvidia-facam-gravacoes-excessivas-no-seu-ssd/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T16:14:17.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Demo de Stranger Than Heaven é criticado por ritmo e áudio",
+      "link": "https://www.adrenaline.com.br/games/demo-de-stranger-than-heaven-e-criticado-por-ritmo-e-audio/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T16:10:12.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "The Witcher 4 tem segredos da Escola da Lince escondidos em seu trailer mais recente",
+      "link": "https://www.adrenaline.com.br/games/the-witcher-4-tem-segredos-da-escola-da-lince-escondidos-em-seu-trailer-mais-recente/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T14:46:55.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Mod faz GTA 6 atingir até 120FPS no PS5 Pro com geração de quadros",
+      "link": "https://www.adrenaline.com.br/games/playstation/mod-faz-gta-6-atingir-ate-120fps-no-ps5-pro-com-geracao-de-quadros/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T14:28:07.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Designer de Destiny afirma que estúdios devem ignorar sugestões do Reddit",
+      "link": "https://www.adrenaline.com.br/games/designer-de-destiny-afirma-que-estudios-devem-ignorar-sugestoes-do-reddit/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T14:08:10.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Data center de IA de Elon Musk emite 19 vezes mais poluentes que o previsto, aponta MIT",
+      "link": "https://www.adrenaline.com.br/ia/data-center-de-ia-de-elon-musk-emite-19-vezes-mais-poluentes-que-o-previsto-aponta-mit/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T14:07:07.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "ASUS prepara monitores OLED com 4K a 360Hz e taxa de atualização de até 750Hz",
+      "link": "https://www.adrenaline.com.br/perifericos/asus-prepara-monitores-oled-com-4k-a-360hz-e-taxa-de-atualizacao-de-ate-750hz/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T13:41:46.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Novo driver AMD Radeon apresenta problemas na reprodução de vídeos; empresa investiga",
+      "link": "https://www.adrenaline.com.br/amd/novo-driver-amd-radeon-apresenta-problemas-na-reproducao-de-videos-empresa-investiga/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T13:00:59.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Remake de Zelda: Ocarina of Time é “exemplo perfeito do que a indústria perdeu”",
+      "link": "https://www.adrenaline.com.br/games/remake-de-zelda-ocarina-of-time-e-exemplo-perfeito-do-que-a-industria-perdeu/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T12:26:37.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "GTA 6 ganha versão não oficial para Linux e já supera os 30 FPS",
+      "link": "https://www.adrenaline.com.br/games/gta-6-versao-nao-oficial-linux-pengvin-30-fps-amd/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T12:23:37.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Ferramenta gratuita corrige problema de throttling em GPUs NVIDIA para notebooks",
+      "link": "https://www.adrenaline.com.br/nvidia/ferramenta-gratuita-corrige-problema-de-throttling-em-gpus-nvidia-para-notebooks/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T12:22:08.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Adeus, nobreak? Nova fonte de PC tem bateria integrada para enfrentar quedas de energia",
+      "link": "https://www.adrenaline.com.br/hardware/fsp-enerxcube-fonte-pc-bateria-integrada-nobreak-quedas-de-energia/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T12:20:53.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Jogos da PlayStation em oferta na Nuuvem; até 80% de desconto",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T12:09:00.000Z",
+      "tag": "💰 Preços"
+    },
+    {
+      "title": "Funcionários da PlayStation são suspeitos de ajudar no roubo de contas",
+      "link": "https://www.adrenaline.com.br/games/playstation/funcionarios-da-playstation-sao-suspeitos-de-ajudar-no-roubo-de-contas/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T11:47:24.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Epic vai proibir que Fortnite seja usado para treinar inteligência artificial",
+      "link": "https://www.adrenaline.com.br/games/epic-vai-proibir-que-fortnite-seja-usado-para-treinar-inteligencia-artificial/",
+      "source": "Adrenaline",
+      "date": "2026-12-21T11:16:53.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Persona 4 Revival vai exigir bem mais do que seus antecessores no PC",
+      "link": "https://www.adrenaline.com.br/games/persona-4-revival-vai-exigir-bem-mais-do-que-seus-antecessores-no-pc/",
+      "source": "Adrenaline",
+      "date": "2026-12-20T21:09:28.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Jogo de gerenciamento de cemitérios para PC de graça hoje &#8211; resgate agora!",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-gerenciamento-de-cemiterios-para-pc-de-graca-hoje-resgate-agora/",
+      "source": "Adrenaline",
+      "date": "2026-12-20T17:40:59.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Jogos da Electronic Arts em oferta na Steam com EA FC 27 por R$ 119 e mais",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-electronic-arts-em-oferta-na-steam-com-ea-fc-27-por-r-119-e-mais/",
+      "source": "Adrenaline",
+      "date": "2026-12-20T17:40:02.000Z",
+      "tag": "📰 Mercado"
+    },
     {
       "title": "PRÉVIA &#124; Stranger Than Heaven é um recomeço ousado para o universo Like a Dragon",
       "link": "https://www.adrenaline.com.br/artigos/previa-stranger-than-heaven-demo/",
@@ -73,13 +220,6 @@
       "tag": "📰 Mercado"
     },
     {
-      "title": "Jogos da Electronic Arts em oferta na Steam com EA FC 27 por R$ 119 e mais",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-electronic-arts-em-oferta-na-steam-com-ea-fc-27-por-r-119-e-mais/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T23:06:00.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
       "title": "Leve seus jogos para qualquer lugar com estes notebooks gamers",
       "link": "https://www.adrenaline.com.br/artigos/leve-seus-jogos-para-qualquer-lugar-com-estes-notebooks-gamers/",
       "source": "Adrenaline",
@@ -141,146 +281,6 @@
       "source": "Adrenaline",
       "date": "2026-12-18T17:27:40.000Z",
       "tag": "📰 Mercado"
-    },
-    {
-      "title": "Mod corrige desempenho limitado do NVIDIA PhysX em jogos antigos do PC",
-      "link": "https://www.adrenaline.com.br/games/pc-games/mod-corrige-desempenho-limitado-do-nvidia-physx-em-jogos-antigos-do-pc/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T16:47:48.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "GameSir prepara controle Kaleid 2, com 8K de polling para o PC",
-      "link": "https://www.adrenaline.com.br/perifericos/gamesir-prepara-controle-kaleid-2-com-8k-de-polling-para-o-pc/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T16:45:38.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "PlateUp! para PC de graça hoje &#8211; resgate agora!",
-      "link": "https://www.adrenaline.com.br/games/pc-games/plateup-para-pc-de-graca-hoje-resgate-agora/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T16:38:22.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "007 First Light tem sequência confirmada pela IO Interactive e Amazon",
-      "link": "https://www.adrenaline.com.br/games/007-first-light-tem-sequencia-confirmada-pela-io-interactive-e-amazon/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T16:01:58.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Ace Combat 8 ganha demo com fatia considerável no PC e nos consoles",
-      "link": "https://www.adrenaline.com.br/games/ace-combat-8-ganha-demo-com-fatia-consideravel-no-pc-e-nos-consoles/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T15:54:07.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos da Bandai Namco em oferta na Steam com até 90% de desconto",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-steam-fim-de-ano/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T15:00:00.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "Nintendo quer usar inteligência artificial para reduzir tamanho dos jogos do Switch 2",
-      "link": "https://www.adrenaline.com.br/games/nintendo-quer-usar-inteligencia-artificial-para-reduzir-tamanho-dos-jogos-do-switch-2/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T14:50:26.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Radeon RX 9070 XT ganha edição especial de 1.400 euros com backplates que reagem à luz UV",
-      "link": "https://www.adrenaline.com.br/amd/powercolor-radeon-rx-9070-xt-red-devil-relics-edition-backplate-uv-preco/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T13:54:22.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Cinco anos depois, GeForce RTX 3070 Ti volta ao mercado com chip da RTX 3080 Ti",
-      "link": "https://www.adrenaline.com.br/nvidia/geforce-rtx-3070-ti-volta-ao-mercado-chip-ga102-rtx-3080-ti-gainward/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T13:50:24.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Stanger Than Heaven libera demo nos consoles que mantém progresso no jogo completo",
-      "link": "https://www.adrenaline.com.br/games/stanger-than-heaven-libera-demo-nos-consoles-que-mantem-progresso-no-jogo-completo/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T13:49:28.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "MSI apresenta monitores OLED de até 750 Hz e brilho de 1.800 nits",
-      "link": "https://www.adrenaline.com.br/hardware/msi-apresenta-monitores-oled-de-ate-750-hz-e-brilho-de-1-800-nits/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T13:46:37.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Sony reconhece potencial da IA, mas não vai confiar totalmente nela",
-      "link": "https://www.adrenaline.com.br/games/playstation/sony-reconhece-potencial-da-ia-mas-nao-vai-confiar-totalmente-nela/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T13:45:41.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "AMD FSR 4.1.2 chega ao Unity com amplo suporte a GPUs Radeon",
-      "link": "https://www.adrenaline.com.br/amd/amd-fsr-4-1-2-chega-ao-unity-com-amplo-suporte-a-gpus-radeon/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T13:09:17.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "Jogos da Square Enix em oferta na Nuuvem; até 90% de desconto",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-square-enix-em-oferta-na-nuuvem-hoje/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T12:25:00.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "GTA 6 não oficial para PC já roda em uma GeForce GTX 1060",
-      "link": "https://www.adrenaline.com.br/games/gta-6-nao-oficial-para-pc-ja-roda-em-uma-geforce-gtx-1060/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T12:12:56.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Modo offline do Steam agora pode ser ativado sem uma conexão com a internet",
-      "link": "https://www.adrenaline.com.br/games/modo-offline-do-steam-agora-pode-ser-ativado-sem-uma-conexao-com-a-internet/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T11:32:58.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "My Time at Sandrock para PC de graça hoje &#8211; resgate agora!",
-      "link": "https://www.adrenaline.com.br/games/pc-games/my-time-at-sandrock-para-pc-de-graca-hoje-resgate-agora/",
-      "source": "Adrenaline",
-      "date": "2026-12-18T01:00:02.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado/",
-      "source": "Adrenaline",
-      "date": "2026-12-17T23:22:14.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "XBOX libera 13 jogos para jogar de graça neste fim de semana – veja lista!",
-      "link": "https://www.adrenaline.com.br/games/xbox/xbox-libera-13-jogos-para-jogar-de-graca-neste-fim-de-semana-veja-lista/",
-      "source": "Adrenaline",
-      "date": "2026-12-17T22:41:19.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos na Steam em oferta de Fim de Ano com até 90% de desconto",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-na-steam-em-oferta-de-fim-de-ano-com-ate-90-de-desconto/",
-      "source": "Adrenaline",
-      "date": "2026-12-17T22:00:09.000Z",
-      "tag": "💰 Preços"
     }
   ]
 }
