@@ -1,7 +1,133 @@
 {
-  "updated": "2026-12-28T21:15:09.027Z",
+  "updated": "2026-12-29T18:24:33.545Z",
   "total": 40,
   "items": [
+    {
+      "title": "Ayaneo Pocket Play ressurge com novo trailer depois de um ano desaparecido",
+      "link": "https://www.adrenaline.com.br/mobile/ayaneo-pocket-play-ressurge-com-novo-trailer-depois-de-um-ano-desaparecido/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T18:02:37.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "ASRock trabalha na própria Steam Machine: mini PC com RX 9060 XT e SteamOS",
+      "link": "https://www.adrenaline.com.br/hardware/asrock-trabalha-na-propria-steam-machine-mini-pc-com-rx-9060-xt-e-steamos/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T17:07:46.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Free Fire terá arma evolutiva grátis e 10 surpresas no aniversário de 2027",
+      "link": "https://www.adrenaline.com.br/games/free-fire-10-anos-aniversario-2027-arma-gratis-eventos/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T17:03:53.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Arknights: Endfield 2.0 chega em 7 de janeiro com Rhodes Island, novos mapas e Operadores",
+      "link": "https://www.adrenaline.com.br/games/arknights-endfield-versao-2-0-rhodes-island-7-janeiro-2027/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T16:59:30.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "realme 17 Ultra terá tela de 185 Hz e capinha com cooler integrado",
+      "link": "https://www.adrenaline.com.br/mobile/realme-17-ultra-tela-185-hz-capinha-cooler-integrado/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T16:51:16.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Steam divulga os jogos mais vendidos da semana no PC; veja o ranking",
+      "link": "https://www.adrenaline.com.br/games/pc-games/steam-divulga-os-jogos-mais-vendidos-da-semana-no-pc-veja-o-ranking-2/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T16:31:47.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "China pode ampliar banimento de mineração, produção, venda e armazenamento de Bitcoin",
+      "link": "https://www.adrenaline.com.br/variedades/china-pode-ampliar-banimento-de-mineracao-producao-venda-e-armazenamento-de-bitcoin/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T16:25:14.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Jogo The Survivalists de graça hoje &#8211; resgate agora!",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogo-the-survivalists-de-graca-hoje-resgate-agora/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T15:59:00.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Jogos para XBOX em oferta por menos de R$ 25; até 90% de desconto",
+      "link": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-25-ate-90-de-desconto/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T15:33:00.000Z",
+      "tag": "💰 Preços"
+    },
+    {
+      "title": "Como ativar Resizable BAR nas GeForce RTX 20 e GTX 16 sem modificar a BIOS",
+      "link": "https://www.adrenaline.com.br/nvidia/como-ativar-resizable-bar-rtx-20-gtx-16-sem-modificar-bios/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T15:10:00.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Overclocker desbloqueia todos os 10.240 núcleos CUDA da GeForce RTX 4080",
+      "link": "https://www.adrenaline.com.br/nvidia/overclocker-desbloqueia-todos-os-10-240-nucleos-cuda-da-geforce-rtx-4080/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T15:06:49.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Software da Intel pode gravar 11,5 GB de dados por dia no seu SSD sem você perceber",
+      "link": "https://www.adrenaline.com.br/intel/intel-computing-improvement-program-11-5-gb-por-dia-ssd/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T14:42:25.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Moore Threads apresenta MTAGR, tecnologia própria para competir com o DLSS",
+      "link": "https://www.adrenaline.com.br/games/pc-games/moore-threads-apresenta-mtagr-tecnologia-propria-para-competir-com-o-dlss/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T14:01:10.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "MTT S180, a nova GPU gamer da Moore Threads, vem com 96GB de memória e 920GB/s de banda",
+      "link": "https://www.adrenaline.com.br/hardware/mtt-s180-a-nova-gpu-gamer-da-moore-threads-vem-com-96gb-de-memoria-e-920gb-s-de-banda/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T13:07:17.000Z",
+      "tag": "🚀 Lançamentos"
+    },
+    {
+      "title": "Jogos da Bandai Namco em oferta na Nuuvem com até 90% de desconto",
+      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-da-bandai-namco-em-oferta-na-nuuvem-com-ate-90-de-desconto-9/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T12:40:22.000Z",
+      "tag": "💰 Preços"
+    },
+    {
+      "title": "Galax é mais uma a trazer de volta as RTX 3070 Ti para o mercado",
+      "link": "https://www.adrenaline.com.br/hardware/galax-e-mais-uma-a-trazer-de-volta-as-rtx-3070-ti-para-o-mercado/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T02:04:21.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Ghost of Yotei ganha versão não oficial para PC com DLSS, Ray Tracing e Frame Generation",
+      "link": "https://www.adrenaline.com.br/games/ghost-of-yotei-ganha-versao-nao-oficial-para-pc-com-dlss-ray-tracing-e-frame-generation/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T00:58:21.000Z",
+      "tag": "📰 Mercado"
+    },
+    {
+      "title": "Menos concorrência para NVIDIA e AMD? Intel pode desistir de nova geração de GPUs gamer",
+      "link": "https://www.adrenaline.com.br/intel/menos-concorrencia-para-nvidia-e-amd-intel-pode-desistir-de-nova-geracao-de-gpus-gamer/",
+      "source": "Adrenaline",
+      "date": "2026-12-29T00:21:34.000Z",
+      "tag": "🚀 Lançamentos"
+    },
     {
       "title": "Jogos de PlayStation em oferta por menos de R$ 35 na Promoção de Férias",
       "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-35-reais-aproveite/",
@@ -155,132 +281,6 @@
       "source": "Adrenaline",
       "date": "2026-12-26T19:57:15.000Z",
       "tag": "💰 Preços"
-    },
-    {
-      "title": "Portátil para emulação Retroid Pocket Flip 3 terá três configurações, começando em US$ 279",
-      "link": "https://www.adrenaline.com.br/mobile/portatil-para-emulacao-retroid-pocket-flip-3-tera-tres-configuracoes-comecando-em-us-279/",
-      "source": "Adrenaline",
-      "date": "2026-12-26T17:23:22.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos de PC em oferta na Virada Nuuvem; até 95% de desconto (+ cupom limitado de 15%)",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-virada-nuuvem-cupom/",
-      "source": "Adrenaline",
-      "date": "2026-12-26T17:02:44.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "Jogo de aventura rítmica de graça hoje &#8211; resgate agora!",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-ritmica-de-graca-hoje-resgate-agora/",
-      "source": "Adrenaline",
-      "date": "2026-12-26T16:44:30.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Thermalright lança novo suporte de GPU com tela LCD embutida",
-      "link": "https://www.adrenaline.com.br/hardware/thermalright-lanca-novo-suporte-de-gpu-com-tela-lcd-embutida/",
-      "source": "Adrenaline",
-      "date": "2026-12-26T16:35:19.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "Hardware do PS5 roda Windows 11 e iguala desempenho da GeForce RTX 4060 em teste",
-      "link": "https://www.adrenaline.com.br/hardware/ps5-windows-11-pswloader-geekbench-vulkan-rtx-4060/",
-      "source": "Adrenaline",
-      "date": "2026-12-26T15:53:54.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Tão largo quanto dois monitores de 27 polegadas: nova tela de 49 polegadas custa US$ 678",
-      "link": "https://www.adrenaline.com.br/perifericos/japannext-jn-49v120dq-hsc9-monitor-49-polegadas-32-9-usb-c-90w/",
-      "source": "Adrenaline",
-      "date": "2026-12-26T15:51:29.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "Colapso: vendas do Steam Deck em 2026 foram 4 vezes menores do que em 2025",
-      "link": "https://www.adrenaline.com.br/hardware/colapso-vendas-do-steam-deck-em-2026-foram-4-vezes-menores-do-que-em-2025/",
-      "source": "Adrenaline",
-      "date": "2026-12-26T14:29:50.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Crimson Desert Enhanced com DLC Charting the Unknown foi crackeado bem no Natal",
-      "link": "https://www.adrenaline.com.br/games/pc-games/crimson-desert-enhanced-com-dlc-charting-the-unknown-foi-crackeado-bem-no-natal/",
-      "source": "Adrenaline",
-      "date": "2026-12-26T13:20:12.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Usuários suspeitam que Anbernic e Mangmi estão usando memória UFS &#8220;reciclada&#8221;",
-      "link": "https://www.adrenaline.com.br/hardware/usuarios-suspeitam-que-anbernic-e-mangmi-estao-usando-memoria-ufs-reciclada/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T18:09:02.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogos de PlayStation em oferta por menos de R$ 25 na Promoção de Férias",
-      "link": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-25-na-promocao-de-ferias-2/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T18:03:00.000Z",
-      "tag": "💰 Preços"
-    },
-    {
-      "title": "ASUS ROG G1000 Edition 20 com case holográfico aparece na Europa custando € 14.999",
-      "link": "https://www.adrenaline.com.br/asus/asus-rog-g1000-edition-20-com-case-holografico-aparece-na-europa-custando-e-14-999/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T17:11:33.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Linux remove 67 linhas de código e melhora desempenho de processadores AMD em até 8% em testes",
-      "link": "https://www.adrenaline.com.br/amd/linux-remove-67-linhas-de-codigo-e-melhora-desempenho-de-processadores-amd-em-ate-8-em-testes/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T16:40:45.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Mini PC FEVM de 2cm com CPU Panther Lake estreia com valores a partir de US$ 1.599",
-      "link": "https://www.adrenaline.com.br/intel/mini-pc-fevm-de-2cm-com-cpu-panther-lake-estreia-com-valores-a-partir-de-us-1-599/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T16:25:55.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "Jogo Deathloop para PC de graça neste Natal &#8211; resgate agora!",
-      "link": "https://www.adrenaline.com.br/games/pc-games/jogo-deathloop-para-pc-de-graca-neste-natal-resgate-agora/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T16:00:41.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "OneXPlayer 3 com Intel Arc G3 Extreme ganha versão Evangelion estilo EVA-01",
-      "link": "https://www.adrenaline.com.br/intel/onexplayer-3-com-intel-arc-g3-extreme-ganha-versao-evangelion-estilo-eva-01/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T15:10:02.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "GMKtec prepara mini PCs com AMD Ryzen de nova geração e até 192 GB de RAM",
-      "link": "https://www.adrenaline.com.br/hardware/gmktec-prepara-mini-pcs-com-amd-ryzen-de-nova-geracao-e-ate-192-gb-de-ram/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T14:48:54.000Z",
-      "tag": "🚀 Lançamentos"
-    },
-    {
-      "title": "TCL vai mostrar o primeiro monitor SQD-Mini LED do mundo na CES 2027",
-      "link": "https://www.adrenaline.com.br/perifericos/tcl-vai-mostrar-o-primeiro-monitor-sqd-mini-led-do-mundo-na-ces-2027/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T14:20:09.000Z",
-      "tag": "📰 Mercado"
-    },
-    {
-      "title": "WinRust reconstrói parte dos Windows 10 e 11 em Rust para usar muito menos memória",
-      "link": "https://www.adrenaline.com.br/microsoft/windows/winrust-reconstroi-parte-dos-windows-10-e-11-em-rust-para-usar-muito-menos-memoria/",
-      "source": "Adrenaline",
-      "date": "2026-12-25T12:29:35.000Z",
-      "tag": "📰 Mercado"
     }
   ]
 }
